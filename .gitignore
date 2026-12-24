@@ -1,0 +1,18 @@
+﻿# Build outputs and machine-local dependencies
+build/
+**/build/
+*.exe
+*.dll
+work/
+
+# IDE and temporary files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.tmp
+*.log
+
+# Temporary Git metadata used by the restricted workspace
+EchoEye.gitdata/
